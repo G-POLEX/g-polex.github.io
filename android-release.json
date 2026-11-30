@@ -1,11 +1,11 @@
 {
   "available": true,
-  "versionCode": 76,
-  "versionName": "1.0.76",
-  "apkUrl": "https://g-polex.github.io/downloads/Exterior-1.0.76.apk",
+  "versionCode": 77,
+  "versionName": "1.0.77",
+  "apkUrl": "https://g-polex.github.io/downloads/Exterior-1.0.77.apk",
   "minimumAndroid": 29,
   "signed": true,
-  "sha256": "993ede35bf6b011ab8f8b44731c24b8630bc511232963591ea44654456b2693d",
+  "sha256": "e15309feb5029624db2f4b2f9734e0386a08b04bc93b32fec5531028fbbce22b",
   "signerSha256": "12200a2967e66dd6cc8cc74b97493f42f606513f5fb252208b9ac4df04f8d3f2",
-  "releaseNotes": "Pegar texto separa la invitación, el título de la obra y sus créditos. Señala el contenido que queda por ubicar y conserva el texto original."
+  "releaseNotes": "La interfaz muestra únicamente la marca Exterior. Los diseños y los archivos exportados conservan su identidad."
 }
