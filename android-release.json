@@ -1,11 +1,11 @@
 {
   "available": true,
-  "versionCode": 74,
-  "versionName": "1.0.74",
-  "apkUrl": "https://g-polex.github.io/downloads/Exterior-1.0.74.apk",
+  "versionCode": 75,
+  "versionName": "1.0.75",
+  "apkUrl": "https://g-polex.github.io/downloads/Exterior-1.0.75.apk",
   "minimumAndroid": 29,
   "signed": true,
-  "sha256": "0610d21d47c448a19aec462225c3636febb278b90a07e27dfa2fdeecd62ce272",
+  "sha256": "5dd4bc49e2564041853cbd1abd9f047c975292fcd9245ed8aa73da3bbaffbdaa",
   "signerSha256": "12200a2967e66dd6cc8cc74b97493f42f606513f5fb252208b9ac4df04f8d3f2",
-  "releaseNotes": "Pegar texto reconoce más formatos y abre el arte directamente en la vista previa. Los campos siguen editables y el texto original se conserva."
+  "releaseNotes": "Pegar texto distingue el título, la invitación, la dirección y las instrucciones de participación. Reconoce solicitudes con o sin encabezado y evita duplicar las repetidas."
 }
