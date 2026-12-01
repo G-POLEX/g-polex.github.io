@@ -1,11 +1,11 @@
 {
   "available": true,
-  "versionCode": 77,
-  "versionName": "1.0.77",
-  "apkUrl": "https://g-polex.github.io/downloads/Exterior-1.0.77.apk",
+  "versionCode": 78,
+  "versionName": "1.0.78",
+  "apkUrl": "https://g-polex.github.io/downloads/Exterior-1.0.78.apk",
   "minimumAndroid": 29,
   "signed": true,
-  "sha256": "e15309feb5029624db2f4b2f9734e0386a08b04bc93b32fec5531028fbbce22b",
+  "sha256": "89e45dbd356f61ab27cf226d3a30e8a1e4158508e38c03a157e8e28817032c1d",
   "signerSha256": "12200a2967e66dd6cc8cc74b97493f42f606513f5fb252208b9ac4df04f8d3f2",
-  "releaseNotes": "La interfaz muestra únicamente la marca Exterior. Los diseños y los archivos exportados conservan su identidad."
+  "releaseNotes": "El Salvador+ acomoda servicios en dos columnas, centra las fechas, distingue horarios por color y adapta el espaciado al contenido. Feria de emprendimiento alinea la ilustración en publicación e historia."
 }
