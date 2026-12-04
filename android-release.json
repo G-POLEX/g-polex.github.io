@@ -1,11 +1,11 @@
 {
   "available": true,
-  "versionCode": 79,
-  "versionName": "1.0.79",
-  "apkUrl": "https://g-polex.github.io/downloads/Exterior-1.0.79.apk",
+  "versionCode": 80,
+  "versionName": "1.0.80",
+  "apkUrl": "https://g-polex.github.io/downloads/Exterior-1.0.80.apk",
   "minimumAndroid": 29,
   "signed": true,
-  "sha256": "1a0cab6d0d2db841381c320c43f32af52e7597e384addc962255ef9e468376fa",
+  "sha256": "60952bb8378e0c31e878cffc2581381cbc9a81ac9d1c1139bf7085b967e0b8eb",
   "signerSha256": "12200a2967e66dd6cc8cc74b97493f42f606513f5fb252208b9ac4df04f8d3f2",
-  "releaseNotes": "Avisos: centra los números bajo un solo ícono de teléfono, distingue el Consulado Virtual y mejora la distribución en publicación e historia."
+  "releaseNotes": "Música: mejora la distribución de títulos largos, ilustración, datos y logotipos en publicaciones e historias."
 }
